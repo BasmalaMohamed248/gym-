@@ -1,0 +1,526 @@
+/*350*/
+@media (max-width: 1300px) {
+        /*--========================= Nav============================-*/
+header nav{
+    position: relative;
+    }
+header nav .container .left h2{
+    font-size: 1.5rem;
+    font-weight:700;
+}
+header nav .container .right button{
+    border: 1px solid rgb(255, 255, 255);
+    background-color: transparent;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+    float: right;
+}
+header nav .container .right button span{
+    display: block;
+    width: 70%;
+    margin: auto;
+    height: 2px;
+    margin-bottom: 5px;
+    background-color: #fff;
+
+}
+header nav .container .right ul {
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    background-color: black;
+    transform: translate(-50%,100%);
+    width: 80%;
+    height: 0;
+    flex-direction: column;
+    z-index: 3;
+    border-radius: 10px;
+    text-align: center;
+    padding: 0px;
+    transition-duration: .5s;
+    overflow: hidden;
+}
+header nav .container .right:focus-within ul{
+    height: 340px;
+        padding: 15px;
+}
+header .space h1{
+    font-size: 2rem;
+}
+header .space h2{
+    font-size: 1.5rem;
+}
+header .space button{
+    padding: 10px;
+}
+
+/*about*/
+#about .container .text{
+    width: 100%;
+}
+#about .container .text .item h2{
+    color: #e46d6d;
+    font-size: 2rem;
+}
+#about .container .text .item p.first{
+    margin: 20px 0px;
+    line-height: 1.5;
+    font-size: 1.2rem;
+}
+#about .container .text .item p.secound{
+    line-height: 1.5;
+    font-size: 1.2rem;
+}
+
+#about .container .photo{
+    width: 100%;
+    margin-top: 20px;
+}
+#about .container .photo img{
+    width: 100%;
+}
+
+/*services*/
+#services .container h1{
+    font-size: 2rem;
+}
+#services .container .content .box#Secound{
+    margin-left: 0%;
+}
+#services .container .content .box .text{
+    width: 100%;
+    order: 2;
+}
+#services .container .content .box .text h2{
+    font-size: 1.5rem;
+}
+#services .container .content .box .icon {
+    order: 1;
+    width: 100%;
+    margin-bottom: 30px;
+}
+#services .container .content .box .icon i {
+    width: 100px;
+    height: 110px;
+}
+
+/*clients*/
+#clients .container{
+    width: 95%;    
+}
+#clients .container h1{
+    font-size: 2rem;
+}
+#clients .container .content .box .item{
+    margin: 0px 0px;
+}
+#clients .container .content .box{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/*trainers*/
+#trainers .container h1{
+    font-size: 2rem;
+}
+#trainers .container .content .box{
+    width: 300px;
+}
+#trainers .container .content .box .item{
+    margin: 0px auto 40px;
+}
+
+/*gallery*/
+#gallery .container{
+    width: 75%;
+}
+#gallery .container h1{
+    font-size: 2.5rem;
+}
+#gallery .container .content{
+    margin: auto;
+}
+#gallery .container .content{
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-template-rows: 300px;
+    grid-template-areas: "one" "two" "three"
+    "four" "five"
+    "six" "seven";
+    border-radius: 10px;
+}
+#gallery .container .content img{
+    height: auto;
+}
+
+/*contact*/
+#contact .container h1{
+    font-size: 2.5rem;
+    margin: 30px 0px;
+}
+#contact .container .content .box{
+    width: 100%;
+}
+#contact .container .content .box .item{
+    margin-bottom: 20px;
+}
+#contact .container .content .box .item#loaction,
+#contact .container .content .box .item#phone{
+    margin-left: 0px;
+}
+#contact .container .form .box{
+    width: 100%;
+}
+#contact .container .form .box .item{
+    margin-bottom: 10px;
+}
+#contact .container button{
+    width: 110px;
+    height: 40px;
+}
+
+/*footer*/
+footer .container{
+    width: 95%;
+}
+footer .container .text .box{
+    width: 100%;
+}
+footer .container .text .box .item ul li{
+    margin-bottom: 10px;
+}
+footer .container .text .box .item{
+    margin-top: -40px;
+}
+
+footer .container .text .box .item ul li a {
+    font-size: 16px;
+}
+footer .container .text .box .item#secound{
+    margin: auto;
+}
+footer .container .text .box .item .photos{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 225px;
+    grid-template-areas: "one" "two" "three"
+    "four" "five" "six"
+    "seven" "eight" "nine";
+    overflow: hidden;
+    column-gap: 0px;
+    row-gap: 10px;
+    margin: auto;
+}
+footer .container .text .box .item h2{
+    margin: 50px 0px 30px 0px;
+    color: #e46d6d;
+    font-size: 1.5rem;
+}
+footer .container .text .box .item .photos{
+    max-width: 550px;
+}
+footer .container .text .box .item .content .row{
+    width: 80%;
+    margin: auto;
+    margin-bottom: 15px;
+}
+footer .container .text .box .item .content .row .item2{
+    font-size: 1rem;
+}
+footer hr{
+    margin: 20px 0px 20px;
+}
+footer .last p{
+    font-size: 1rem;
+    text-align: center;
+    margin: auto;
+    width: 90%;
+}
+footer .last .icons i{
+    padding: 10px 15px;
+}
+footer .container .text .box .item ul {
+    margin-bottom: -30px;
+}
+}
+
+ /*450*/
+@media (min-width: 371px) and (max-width: 1300px) {
+#about .container .photo{
+    width: 80%;
+    margin: 20px auto 0px;
+}
+#about .container .photo img{
+    width: 100%;
+}
+#services .container{
+    width: 60%;
+    margin: auto;
+}
+
+#clients .container{
+    width: 80%;   
+}
+#services .container .content .box .text h2{
+    font-size:1.7rem;
+}
+#trainers .container h1{
+    font-size: 2.5rem;
+}
+}
+
+/*650*/
+@media (min-width: 577px) and (max-width: 1300px){
+#about .container{
+    padding: 10px 0px 0px;
+}
+#about .container .text{
+    width: 100%;
+}
+#about .container .photo{
+    width: 70%;
+}
+#about .container .photo img{
+    width: 100%;
+}
+#services .container{
+    width: 50%;
+    margin: auto;
+}
+#clients .container{
+    width: 90%;   
+}
+#clients .container h1{
+    font-size: 2rem;
+}
+#clients .container .content .box{
+    width: 50%;
+    margin-bottom: 20px;
+}
+#clients .container .content .box .item{
+    margin: 0px 30px;
+}
+
+#trainers .container .content{
+    column-gap: 60px;
+    
+}
+#gallery .container .content {
+    max-width: 350px;
+}
+#gallery .container .content #box{
+    margin: auto;
+}
+#gallery .container .content img{
+    width: 100%;
+}
+
+footer .container{
+    width: 85%;
+}
+footer .container .text .box .item{
+    margin-top: -20px;
+}
+footer .container .text .box .item ul {
+    margin-bottom: -30px;
+}
+footer .container .text .box .item .photos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px 100px;
+    grid-template-areas: "one two three"
+    "four five six"
+    "seven eight nine";
+    overflow: hidden;
+    column-gap: 20px;
+    row-gap: 30px;
+    margin: 0;
+}
+footer .container .text .box .item .content .row{
+    width: 80%;
+    margin: 0;
+    margin-bottom: 15px;
+}
+footer .container .text .box .item .content .row .item2{
+    font-size: 1rem;
+}
+footer hr{
+    margin: 20px 0px 20px;
+}
+footer .last p{
+    font-size: 1rem;
+    text-align: center;
+    margin: auto;
+    width: 90%;
+}
+footer .last .icons i{
+    padding: 10px 15px;
+}
+
+}
+
+/*850*/
+@media (min-width: 769px) and (max-width: 1300px) {
+#about .container .text{
+    width: 50%;
+}
+#about .container .photo{
+    width: 50%;
+}
+#about .container .photo img{
+    width: 100%;
+}
+#services .container{
+    width: 85%;
+    margin: auto;
+}
+#services .container h1{
+    font-size:2.5rem;
+}
+#services .container .content .box#Secound{
+    margin-left: 15%;
+}
+#services .container .content .box .text{
+    width: 80%;
+}
+#services .container .content .box .text#Third{
+    margin-bottom: 100px;
+}
+#services .container .content .box .text{
+    order: 1;
+}
+#services .container .content .box#Secound .text{
+    order: 2;
+}
+#services .container .content .box .text h2{
+    font-size: 2rem;
+}
+#services .container .content .box .icon {
+    width: 20%;
+}
+#services .container .content .box#Secound .icon{
+    order: 1;
+}
+#services .container .content .box .icon {
+    order: 2;
+}
+#gallery .container{
+    width: 85%;
+}
+#gallery .container .content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-template-rows: 300px 300px 300px;
+    grid-template-areas: "one two three"
+    "one four five"
+    "six four seven";
+    border-radius: 10px;
+    max-width: none;
+}
+#gallery .container .content img{
+    height: 100%;
+    width: 100%;
+}
+#gallery .container .content {
+    width: 100%;
+    background-color: red;
+}
+#gallery .container .content #box{
+    margin: 0;
+}
+#contact .container .content .box{
+    width: 33.33%;
+}
+#contact .container .content .box .item#loaction,
+#contact .container .content .box .item#phone{
+    margin-left: 20px;
+}
+#contact .container .form .box{
+    width: 33.33%;
+}
+#contact .container button{
+    width: 110px;
+    height: 40px;
+}
+#contact .container .content .box .item a{
+    font-size:16px;
+}
+footer .container .text .box .item .content .row{
+    width: 60%;
+}
+}
+/*1050*/
+@media (min-width: 992px) and (max-width: 1300px) {
+#about .container .photo{
+    width: 40%;
+}
+#about .container .photo img{
+    width: 100%;
+}
+#trainers .container .content{
+    margin: auto;
+}
+#trainers .container .content .box{
+    width: 25%;
+}
+#trainers .container .content{
+    column-gap: 0px;
+}
+
+#trainers .container .content .box .item{
+    margin-right: 20px;
+}
+
+#contact .container{
+    width: 85%;
+}
+footer .container .text .box{
+    width: 33.33%;
+}
+footer .container .text .box .item#secound{
+    margin-right: 30px;
+}
+footer .container .text .box .item .photos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px 100px;
+    grid-template-areas: "one two three"
+    "four five six"
+    "seven eight nine";
+    overflow: hidden;
+    column-gap: 10px;
+    row-gap: 0px;
+}
+footer .container .text .box .item .photos{
+    max-width: none;
+
+}
+footer .container .text .box .item .photos{
+        min-width: 250px;
+}
+footer .container .text .box .item .photos img{
+    width: 100%;
+    height: 80%;
+    display: block;
+}
+footer .container .text .box .item .content .row{
+    width: 100%;
+}
+footer .container .text .box .item ul {
+    margin-bottom: 0px;
+}
+footer .container .text .box:first-child .item{
+font-size: 1.6rem;
+}
+footer .container .text .box .item{
+    margin-top: 0px;
+}
+
+}
